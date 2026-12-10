@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # Gaku-Mod-Tools 模组目录
 
 > 最后维护时间：2026-12-10
