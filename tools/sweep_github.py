@@ -64,7 +64,7 @@ RELEVANCE_KEYWORDS = [
 ]
 
 GITHUB_REPO_RE = re.compile(r"https?://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)")
-ROW_URL_RE = re.compile(r"^\|\s*\[[^\]]+\]\((https?://[^)]+)\)\s*\|")
+ROW_URL_RE = re.compile(r"^\|\s*\[[^\]]+\]\((https?://[^)]+)\)")
 LAST_MAINT_RE = re.compile(r"(最后维护时间：)\d{4}-\d{2}-\d{2}")
 TZ_CN = timezone(timedelta(hours=8))
 

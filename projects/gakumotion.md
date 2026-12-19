@@ -23,7 +23,7 @@
 | 动作重定向 | 持续改进 | [相关 Issues](https://github.com/crested-ezios/GakuMotion/issues) |
 | 面部与口型 | 持续改进 | 欢迎补充 |
 | 多人演出 | 开发与验收中 | 主仓库、[54yq/GakuMotion](https://github.com/54yq/GakuMotion) |
-| 舞台与灯光 | 实验探索 | 主仓库、[54yq/GakuMotion](https://github.com/54yq/GakuMotion)、[MyuriKanao/GakuMotion](https://github.com/MyuriKanao/GakuMotion) |
+| 舞台与灯光 | 实验探索 | 主仓库、[54yq/GakuMotion](https://github.com/54yq/GakuMotion) |
 | 外部演出控制 | 接口开发中 | 欢迎补充 |
 | 用户界面 | 交互设计与技术探索 | 欢迎补充 |
 
@@ -31,7 +31,6 @@
 
 | Fork | 维护者 | 主要探索方向 | 开发入口 |
 |---|---|---|---|
-| [MyuriKanao/GakuMotion](https://github.com/MyuriKanao/GakuMotion) | [MyuriKanao](https://github.com/MyuriKanao) | 摄影场景扩展、原生 Live 灯光、演出组件组合与节拍同步 | [dev](https://github.com/MyuriKanao/GakuMotion/tree/dev) |
 | [54yq/GakuMotion](https://github.com/54yq/GakuMotion) | [54yq](https://github.com/54yq) | 多人演出、Live 接管、动作校正与原生物理研究 | [main](https://github.com/54yq/GakuMotion/tree/main) |
 
 ## 如何参与
